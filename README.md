@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-temoinpublic-fr is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Témoin public provides a service to timestamp documents, proving their existence at a specific date without modification. Users can upload files or provide URLs, receive a receipt, and verify later. The platform serves public administrations, municipalities, editors, insurers, notaries, and personnel services, offering over 21,000 timestamps since October 2026.
 
-**Areas:** Company
+**Areas:** Public Records · Timestamping · Document Verification · French Service · Government
 
 ## Témoin public on APIs.io
 
@@ -74,9 +74,9 @@ Everything profiled for Témoin public is published on APIs.io rather than in th
 
 ### APIs (3)
 
-- [Témoin public Dater API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-dater-api/) — The Dater API from Témoin public, for dater.
-- [Témoin public Lire API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-lire-api/) — The Lire API from Témoin public, for lire.
-- [Témoin public Registre API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-registre-api/) — The Registre API from Témoin public, for registre.
+- [Témoin public Dater API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-dater-api/) — The Dater API from Témoin public — 4 operation(s) for dater.
+- [Témoin public Lire API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-lire-api/) — The Lire API from Témoin public — 5 operation(s) for lire.
+- [Témoin public Registre API](https://apis.io/apis/temoinpublic-fr/temoinpublic-fr-registre-api/) — The Registre API from Témoin public — 3 operation(s) for registre.
 
 ### Published properties
 
@@ -111,18 +111,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 32.0** — thin · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 33.1** — thin · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
-| Contract quality | 47.6 |
+| Discoverability | 61.7 |
+| Contract quality | 41.8 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 19.0 |
+| Developer ergonomics | 25.5 |
 | Access clarity | 8.5 |
 
-**Agent readiness 26.8** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -136,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -148,11 +148,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/temoinpublic-fr/](https://apis.io/providers/temoinpublic-fr/).
 
